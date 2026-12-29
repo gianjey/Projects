@@ -1,6 +1,36 @@
 Mega Project List
 ========
 
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [karan/Projects](https://github.com/karan/Projects) (in the original text below the same repository also appears under the older address `thekarangoel/Projects`), a list of practical programming exercises compiled by Karan Goel. The fork stops at the upstream commit of 2015-01-27 (181 commits) and adds nothing of its own apart from this section.
+
+It is not a list of links: each entry is the name of a small program to write, followed by a few lines that say what it must do. The exercises do not depend on a programming language. There are 92 of them in 13 categories:
+
+| Category | Projects |
+| --- | --- |
+| Numbers | 22 |
+| Classic Algorithms | 4 |
+| Graph | 5 |
+| Data Structures | 1 |
+| Text | 12 |
+| Networking | 7 |
+| Classes | 10 |
+| Threading | 2 |
+| Web | 9 |
+| Files | 6 |
+| Databases | 7 |
+| Graphics and Multimedia | 6 |
+| Security | 1 |
+
+The original text says that each category has its own folder, but this repository contains no category folders and no solutions: the solutions are in the separate repository linked in the README. Note that the table of contents of the original README links to the upstream repository, not to this page.
+
+The other files are `CONTRIBUTING.md`, `LICENSE.md` (MIT), `.gitignore` and the `RECOGNITION/` folder: a short page with ten screenshots from July 2013, when the original repository appeared in GitHub's lists of most popular repositories.
+
+---
+
 A list of practical projects that anyone can solve in any programming language (See [solutions](https://github.com/thekarangoel/Projects-Solutions)). These projects are divided in multiple categories, and each category has its own folder.
 
 To get started, simply fork this repo.
