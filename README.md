@@ -29,6 +29,10 @@ The original text says that each category has its own folder, but this repositor
 
 The other files are `CONTRIBUTING.md`, `LICENSE.md` (MIT), `.gitignore` and the `RECOGNITION/` folder: a short page with ten screenshots from July 2013, when the original repository appeared in GitHub's lists of most popular repositories.
 
+### Link check
+
+All the links in the Markdown files of this repository were tested automatically on 30 December 2026: 25 distinct addresses, of which 20 answered correctly, 1 no longer answered (page not found or domain that no longer exists, tested twice) and 4 could not be verified automatically (the site refuses automated requests, asks for a login or did not answer). For 0 of the links that no longer answered the new address of the same resource was found, checked and put in place of the old one, with the note "link updated on 30 December 2026". The other 1 are marked in the text, right after the link, as no longer valid, with the date and, where one exists, a link to the copy kept by the Internet Archive (1 of 1). Nothing was removed and the other links were left as they are.
+
 ---
 
 A list of practical projects that anyone can solve in any programming language (See [solutions](https://github.com/thekarangoel/Projects-Solutions)). These projects are divided in multiple categories, and each category has its own folder.
@@ -50,7 +54,7 @@ This repo was compiled by [Karan Goel](http://twitter.com/karangoel).
 
 Problems are motivated by the ones shared at:
 
-* [Martyr2’s Mega Project List](http://www.dreamincode.net/forums/topic/78802-martyr2s-mega-project-ideas-list/)
+* [Martyr2’s Mega Project List](http://www.dreamincode.net/forums/topic/78802-martyr2s-mega-project-ideas-list/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20220525071929/https://www.dreamincode.net/forums/topic/78802-martyr2s-mega-project-ideas-list/))_
 * [Rosetta Code](http://rosettacode.org/)
 
 ## Table of Contents
